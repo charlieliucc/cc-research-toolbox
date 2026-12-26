@@ -12,7 +12,7 @@
 | **Revo** | 汇总 Word 修订和批注，逐条整理修改记录与回复 | [Repository](https://github.com/charlieliucc/revo-review-organizer) |
 | **CC转写校对助手 · CC Transcript Assistant** | 对照音频校对访谈转写文本和字幕 | [Repository](https://github.com/charlieliucc/cc-transcript-assistant) · [下载](https://github.com/charlieliucc/cc-transcript-assistant/releases) |
 | **LitEase** | 导入文献列表，筛选文献并记录筛选结果 | — |
-| **CC Scholar Plus** | 通过浏览器扩展和 Zotero 插件检索论文、阅读文献 | — |
+| **CC Scholar Plus** | 通过浏览器扩展和 Zotero 插件检索论文、阅读文献 | [Chrome 源码](https://github.com/charlieliucc/CC-Scholar-Plus-Chrome) · [Chrome 下载](https://github.com/charlieliucc/CC-Scholar-Plus-Chrome/releases) |
 
 还可以从工具箱打开 [Scholarly Tracker 在线示例](https://charlieliucc.github.io/scholarly-tracker/)，按期刊查看每日更新的论文。
 
