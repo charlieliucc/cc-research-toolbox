@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | **CiteRev** | 导入 Word 或 PDF，核对正文引文与文末参考文献，检查引用格式和分布 | [Web](https://github.com/charlieliucc/citerev-web) · [Desktop](https://github.com/charlieliucc/citerev-desktop) |
 | **Revo** | 汇总 Word 修订和批注，逐条整理修改记录与回复 | [Repository](https://github.com/charlieliucc/revo-review-organizer) |
-| **Transcript Helper** | 对照音频校对访谈转写文本和字幕 | — |
+| **CC转写校对助手 · CC Transcript Assistant** | 对照音频校对访谈转写文本和字幕 | [Repository](https://github.com/charlieliucc/cc-transcript-assistant) · [下载](https://github.com/charlieliucc/cc-transcript-assistant/releases) |
 | **LitEase** | 导入文献列表，筛选文献并记录筛选结果 | — |
 | **CC Scholar Plus** | 通过浏览器扩展和 Zotero 插件检索论文、阅读文献 | — |
 
